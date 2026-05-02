@@ -1,0 +1,9 @@
+langgraph
+langchain-community
+langchain-openai
+fastapi
+uvicorn
+python-dotenv
+pydantic
+bandit        # Our first "Open Source" security tool
+pyyaml

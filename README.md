@@ -73,3 +73,13 @@ python main.py
 ## 🤝 Contributing
 This project was built as part of a B.Tech final-year initiative focused on GenAI and Cybersecurity. 
 Feel free to fork the repo and submit pull requests for additional language support (Java, JavaScript, C++)!
+
+## Dashboard Look's ike:
+Starting Window
+<img width="1912" height="1028" alt="image" src="https://github.com/user-attachments/assets/d2e68fb8-933f-4282-bc8a-b6258ec28794" />
+
+Analysis Window (Comparison of Codes)
+<img width="1858" height="932" alt="image" src="https://github.com/user-attachments/assets/d77daf94-ee3e-4d3a-aa27-8cef3e8b35d9" />
+
+Final Report
+<img width="1759" height="909" alt="image" src="https://github.com/user-attachments/assets/a807db56-7104-4a4f-9c61-1e3f02711a37" />
